@@ -21,6 +21,20 @@ An automatic stamping machine works on the principle of a microcontroller named 
 
 <img src="https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/0/a000067_front_3.jpg" width="400" height="300" />
 
+***
+### **Advantages of Automatic Stamping Machine**:
+* It is useful in industries.
+* It can be used for mass stamping.
+* It can be used in post offices for stamping on letters.
+* It can be used in schools and colleges for stamping
+of college logos or signature purposes.
+* It is useful in many offices and press mills.
+* It can be used for stamping on I-Cards.
+* It can be used to give any shape of an impression on
+cards.
+
+***
+
 ### **Existing solutions to the problem**: 
 There are various kinds of stamping machines already in use in different industries that are based on different mechanisms.
 <img src="https://5.imimg.com/data5/GL/SQ/MY-38608861/batch-coding-machine-500x500.jpg" width="400" height="400" /> <img src="https://5.imimg.com/data5/JA/UD/MY-16362964/automatic-cutting-machine-500x500.jpg" width="400" height="400" />
