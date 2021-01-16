@@ -3,10 +3,7 @@
 The process of stamping/printing on the objects is manual in the ABC packaging company. Continuous manual stamping/printing requires a lot of effort and results in fatigue. To overcome this problem, the company is in need of an automatic stamping machine that can stamp the company logo, company address, product details, etc. on the packed products, paper/documents, boxes, or bottles.
 
 ***
-### What is stamping?
-Impressing a pattern or mark on a surface, object, or document using an engraved or inked block or die is referred to as stamping.
 
-***
 
 ### **Automatic Stamping Machine**: 
 Stamping Machine is one of the principal machines in the stamping industry & printing industry. It is mainly used as the name indicates to stamp the logo, name, or any other details of the company.
@@ -26,4 +23,21 @@ There are various kinds of stamping machines already in use in different industr
 
 ### **Various kinds of solutions**:
 There are basically 3 kinds of solutions or methods with which the machine can be designed. They involve pneumatic, hydraulic and electric mechanisms. The complexity, efficiency, accuracy, maintenance, and other aspects differ with each mechanism. The table below shows the difference between each of the mechanisms
-![Difference between each mechanism](https://library.automationdirect.com/wp-content/uploads/2016/01/Table-1A-Linear-Power-Transmission-Comparison.jpg)
+|Characteristics| Pneumatic| Hydraulic |Electric|
+|-------------|----------|----------|--------|
+|Complexity |Simple |Medium |Medium\High|
+|Peak power |High| Very high |High|
+|Size| Low size\force| Very low size\force| Medium size\force|
+|Control| Simple valves| Simple valves| Electronic controller|
+|Position accuracy| Good| Good| Better|
+|Speed| Fast| Slow| Fast|
+|Purchase cost| Low| High| High|
+|Operating cost| Medium| High| Low|
+|Maintenance cost| Low| High| Low|
+|Utilities| Compressor\power\pipes| Pump\power\pipes| Power only|
+|Efficiency| Low| Low| High| 
+|Reliability| Excellent| Good| Good| 
+|Maintenance| Low| Medium| Medium|
+
+
+
