@@ -43,9 +43,8 @@ There are basically 3 kinds of solutions or methods with which the machine can b
 |Reliability| Excellent| Good| Good| 
 |Maintenance| Low| Medium| Medium|
 
-### Do It Yourself Solution:
-<img src="https://i.ytimg.com/vi/ZdLs4QHct60/maxresdefault.jpg" width="450" height="300" />
-
-The link to the video: [Automatic Stamping Machine using Arduino](https://www.youtube.com/watch?v=ZdLs4QHct60)
+### Do It Yourself Solutions:
+<img src="https://i.ytimg.com/vi/ZdLs4QHct60/maxresdefault.jpg" width="450" height="300" /> The link to the video: [Automatic Stamping Machine using Arduino](https://www.youtube.com/watch?v=ZdLs4QHct60)
+<img src="https://i.ytimg.com/vi/imURIY-eqqA/maxresdefault.jpg" width="450" height="300" /> The link to the video: [Automatic Stamping Machine(No controller used)](https://youtu.be/imURIY-eqqA)
 
 
