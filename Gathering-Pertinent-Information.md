@@ -19,11 +19,11 @@ By using this machine we can easily print the logo, name, details of the company
 ### **Principle**: 
 An automatic stamping machine works on the principle of a microcontroller named Arduino. This project aims at developing a working model of an Arduino Controlled Stamping Machine that works on an Arduino controller that controls the feed and stamping mechanism of product useful in many kinds of industries.
 
-![Arduino mega](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/0/a000067_front_3.jpg)
+<img src="https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/0/a000067_front_3.jpg" width="400" height="300" />
 
 ### **Existing solutions to the problem**: 
 There are various kinds of stamping machines already in use in different industries that are based on different mechanisms.
-![Semi-automatic stamping machine](https://5.imimg.com/data5/GL/SQ/MY-38608861/batch-coding-machine-500x500.jpg) ![Industrial Stamping machine 2](https://5.imimg.com/data5/JA/UD/MY-16362964/automatic-cutting-machine-500x500.jpg)
+<img src="https://5.imimg.com/data5/GL/SQ/MY-38608861/batch-coding-machine-500x500.jpg" width="400" height="400" /> <img src="https://5.imimg.com/data5/JA/UD/MY-16362964/automatic-cutting-machine-500x500.jpg" width="400" height="400" />
 
 ### **Various kinds of solutions**:
 There are basically 3 kinds of solutions or methods with which the machine can be designed. They involve pneumatic, hydraulic and electric mechanisms. The complexity, efficiency, accuracy, maintenance, and other aspects differ with each mechanism. The table below shows the difference between each of the mechanisms
