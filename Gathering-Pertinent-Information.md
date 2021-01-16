@@ -6,6 +6,8 @@ The process of stamping/printing on the objects is manual in the ABC packaging c
 ### **What is stamping?**
 Impressing a pattern or mark on a surface, object, or document using an engraved or inked block or die is referred to as stamping.
 
+***
+
 
 ### **Automatic Stamping Machine**: 
 Stamping Machine is one of the principal machines in the stamping industry & printing industry. It is mainly used as the name indicates to stamp the logo, name, or any other details of the company.
@@ -41,5 +43,7 @@ There are basically 3 kinds of solutions or methods with which the machine can b
 |Reliability| Excellent| Good| Good| 
 |Maintenance| Low| Medium| Medium|
 
+### Do It Yourself Solution:
+<img src="https://i.ytimg.com/vi/ZdLs4QHct60/maxresdefault.jpg" width="400" height="400" />
 
-
+The link to the video: [Automatic Stamping Machine using Arduino](https://www.youtube.com/watch?v=ZdLs4QHct60)
