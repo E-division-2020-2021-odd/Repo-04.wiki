@@ -3,6 +3,8 @@
 The process of stamping/printing on the objects is manual in the ABC packaging company. Continuous manual stamping/printing requires a lot of effort and results in fatigue. To overcome this problem, the company is in need of an automatic stamping machine that can stamp the company logo, company address, product details, etc. on the packed products, paper/documents, boxes, or bottles.
 
 ***
+### **What is stamping?**
+Impressing a pattern or mark on a surface, object, or document using an engraved or inked block or die is referred to as stamping.
 
 
 ### **Automatic Stamping Machine**: 
