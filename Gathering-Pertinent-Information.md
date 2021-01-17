@@ -66,4 +66,29 @@ The link to the video: [Automatic Stamping Machine using Arduino](https://www.yo
 
 The link to the video: [Automatic Stamping Machine(No controller used)](https://youtu.be/imURIY-eqqA)
 
+##  Materials Required 
+### Electonic Components Required
+|Sl No|Electronic Component|Mechanism/Working Principle Indentified|Links|
+|-----|--------------------|---------------------------------------|-----|
+|1|PCB|||
+|2|Power Transistor|||
+|3|Regulators|||
+|4|Capacitors|||
+|5|Terminal Block|||
+|6|Tectile Switch|||
+|7|Aurdino|||
+|8|Heat Sinks|||
+|9|Female Header Pins|||
+|10|LED|||
+|11|Power Supply Jack|||
+|12|Resistors|||
+|13|Infrared Sensor|||
+|14|Solenoid|||
+### Mechanical components Required
+|Sl No|Mechanical Component|Mechanism/Working Principal Indentified|Links|
+|-----|--------------------|---------------------------------------|-----|
+|1|Stepper Motor Driver|||
+|2|Stepper Motor Assembly|||
+|3|Timing Belt|||
+|4|Baring Assembly|||
 
