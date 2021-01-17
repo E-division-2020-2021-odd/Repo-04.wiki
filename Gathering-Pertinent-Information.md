@@ -8,6 +8,26 @@ Impressing a pattern or mark on a surface, object, or document using an engraved
 
 ***
 
+### **History of stamping**
+**Wax seals (500 CE)**:
+The wax seal first appeared in the Middle Ages, and like many seals before it was used to close official documents and seal correspondence. Wax sealing was taken up by the ruling classes and as it became more common, instead of carrying around handheld stamps, those in power started to wear signet rings – a ring emblazoned with the owner’s seal. This made it a lot easier to transport and led to the introduction of customs like ring kissing.
+
+**The printing press (1450 CE)**:
+Woodblock printing was commonplace in 14th-century Europe but was costly and time-consuming. This led many metalsmiths to experiment with movable type.
+Johannes Gutenberg perfected the technique in 1450, adapting an old wine press and metal handset blocks. His invention became famous and made it easier to mass-produce books like the Bible. Unfortunately, he didn’t get to enjoy his invention for long, as it was taken from him in a lawsuit and given to one of his debtors.
+
+<img src="https://www.speedystamps.co.uk/blog/wp-content/uploads/2019/11/printing-1093509_1920-1024x717.png" width="500" height="400" />
+
+**Quick-drying ink (the 1800s)**:
+Ink has been made from different substances over the centuries, from soot and turpentine to lead and egg whites. Printers added chemicals to their inks for a number of reasons. But it wasn’t until the 19th century that solvents were added, dramatically cutting the time it took for the ink to dry.
+
+**Rubber stamps (the 1860s)**:
+The rubber stamp came about in the mid-1800s after Charles Goodyear discovered the vulcanization process. Soon after, rubber stamps became commercially viable and were sold primarily to businesses for dating and pricing. In fact, one of the oldest existing self-inking stamps is a vintage pricing stamp circa 1886.
+
+**Electronic stamps (modern-day)**:
+Today, we see a wide variety of stamps. Our most futuristic is the Colop e-mark, which allows you to create, edit, and transfer full color imprints.
+
+***
 
 ### **Automatic Stamping Machine**: 
 Stamping Machine is one of the principal machines in the stamping industry & printing industry. It is mainly used as the name indicates to stamp the logo, name, or any other details of the company.
@@ -76,7 +96,7 @@ The link to the video: [Automatic Stamping Machine(No controller used)](https://
 ### **Electronic Components Required**
 |SL No| Electronic Component| Mechanism/Working Principle Identified |Links|
 |-----|--------------------|---------------------------------------|-----|
-|1|PCB|PCB helps to route power n electronics signals between different parts of the device |https://en.wikipedia.org/wiki/Printed_circuit_board|
+|1|PCB|PCB helps to route power and electronics signals between different parts of the device |https://en.wikipedia.org/wiki/Printed_circuit_board|
 |2|Power Transistor |n-p-n junction| https://www.elprocus.com/what-is-a-power-transistor-types-and-its-working/|
 |3|Regulators|Voltage regulation|https://cutt.ly/hjUOitk|
 |4|Capacitors|Variation of capacitance when in contact with earthed conductor|https://en.wikipedia.org/wiki/Capacitor|
@@ -98,3 +118,9 @@ The link to the video: [Automatic Stamping Machine(No controller used)](https://
 |3|Timing Belt| It helps turn the camshafts via the crankshaft as the various parts rotate at a consistent ratio of speeds|https://www.systeal.com/5239-large_default/stepper-motor-timing-belt-gt2.jpg|
 |4|Bearing Assembly| It support the shaft that rotates inside the machinery|https://3.imimg.com/data3/GU/PP/MY-513384/ball-bearing-assembly-250x250.jpg|
 
+***
+
+### **References**:
+1.  International Journal of Scientific & Engineering Research, Volume 8, Issue 2, February-2017 ISSN 2229-5518 ARDUINO CONTROLLED AUTOMATIC PAPER STAMPING MACHINE Yusha Patel, Prajakta Atale, Maitri Shah; Prof. R.S. Deshmukh.
+1.  International Journal of Advance Research in Science and Engineering, Vol. No. 6, Issue No. 2 February 2017, AUTOMATIC STAMPING AND PAD PRINTING MACHINE Mr. D .S .Welkar 1 , Lalit S.Saindane2 , Niraj S. Nerker3 , Harshal R.Baviskar4 ,Vishal P. Sonawane5
+1. https://www.speedystamps.co.uk/blog/2019/11/the-history-of-stamping/#:~:text=The%20earliest%20example%20of%20what,fabric%20to%20form%20an%20impression.
