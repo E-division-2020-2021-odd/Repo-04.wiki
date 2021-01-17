@@ -39,6 +39,8 @@ cards.
 There are various kinds of stamping machines already in use in different industries that are based on different mechanisms.
 <img src="https://5.imimg.com/data5/GL/SQ/MY-38608861/batch-coding-machine-500x500.jpg" width="400" height="400" /> <img src="https://5.imimg.com/data5/JA/UD/MY-16362964/automatic-cutting-machine-500x500.jpg" width="400" height="400" />
 
+***
+
 ### **Various kinds of solutions**:
 There are basically 3 kinds of solutions or methods with which the machine can be designed. They involve pneumatic, hydraulic and electric mechanisms. The complexity, efficiency, accuracy, maintenance, and other aspects differ with each mechanism. The table below shows the difference between each of the mechanisms
 |Characteristics| Pneumatic| Hydraulic |Electric|
@@ -57,6 +59,8 @@ There are basically 3 kinds of solutions or methods with which the machine can b
 |Reliability| Excellent| Good| Good| 
 |Maintenance| Low| Medium| Medium|
 
+***
+
 ### Do It Yourself Solutions:
 <img src="https://i.ytimg.com/vi/ZdLs4QHct60/maxresdefault.jpg" width="450" height="300" /> 
 
@@ -66,29 +70,31 @@ The link to the video: [Automatic Stamping Machine using Arduino](https://www.yo
 
 The link to the video: [Automatic Stamping Machine(No controller used)](https://youtu.be/imURIY-eqqA)
 
+***
+
 ## **Materials Required** 
 ### **Electonic Components Required**
 |Sl No|Electronic Component|Mechanism/Working Principle Indentified|Links|
 |-----|--------------------|---------------------------------------|-----|
 |1|PCB||https://en.wikipedia.org/wiki/Printed_circuit_board|
-|2|Power Transistor|n-p-n junction| https://www.elprocus.com/what-is-a-power-transistor-types-and-its-working/#:~:text=The%20transistor%20which%20is%20used,supplies%20given%20to%20the%20transistor.|
+|2|Power Transistor|n-p-n junction| https://www.elprocus.com/what-is-a-power-transistor-types-and-its-working/|
 |3|Regulators|Voltage regulation|https://cutt.ly/hjUOitk|
 |4|Capacitors|Variation of capacitance when in contact with earthed conductor|https://en.wikipedia.org/wiki/Capacitor|
 |5|Terminal Block|Secure connections|https://www.electricaleasy.com/2018/03/terminal-block-types.html|
-|6|Tactile Switch|||
+|6|Tactile Switch|Breaks and joins the circuit|https://ecb.omron.com.sg/special/switch/basic02-03|
 |7|Aurdino|Microcontroller|https://www.arduino.cc/en/Guide/Introduction|
 |8|Heat Sinks|Transfer of thermal energy|https://en.wikipedia.org/wiki/Heat_sink|
-|9|Female Header Pins|||
+|9|Female Header Pins||https://en.wikipedia.org/wiki/Pin_header|
 |10|LED|p–n junction diode|https://en.wikipedia.org/wiki/Light-emitting_diode|
-|11|Power Supply Jack|||
+|11|Power Supply Jack||https://en.wikipedia.org/wiki/DC_connector|
 |12|Resistors|Principle of Ohm's law|https://en.wikipedia.org/wiki/Resistor|
-|13|Infrared Sensor||https://robu.in/ir-sensor-working/|
+|13|Infrared Sensor|Emission, and detection of infrared radiation|https://robu.in/ir-sensor-working/|
 |14|Solenoid|Principle of “electromagnetism”|https://en.wikipedia.org/wiki/Solenoid|
 ### **Mechanical components Required**
 |Sl No|Mechanical Component|Mechanism/Working Principal Indentified|Links|
 |-----|--------------------|---------------------------------------|-----|
-|1|Stepper Motor Driver||https://www.pololu.com/category/120/stepper-motor-drivers|
-|2|Stepper Motor Assembly|||
-|3|Timing Belt|||
-|4|Baring Assembly|||
+|1|Stepper Motor Driver|Supply of current through various phases in pulses|https://www.pololu.com/category/120/stepper-motor-drivers|
+|2|Stepper Motor||https://en.wikipedia.org/wiki/Stepper_motor|
+|3|Timing Belt||https://www.systeal.com/5239-large_default/stepper-motor-timing-belt-gt2.jpg|
+|4|Bearing Assembly||https://3.imimg.com/data3/GU/PP/MY-513384/ball-bearing-assembly-250x250.jpg|
 
