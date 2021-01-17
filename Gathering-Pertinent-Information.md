@@ -66,25 +66,25 @@ The link to the video: [Automatic Stamping Machine using Arduino](https://www.yo
 
 The link to the video: [Automatic Stamping Machine(No controller used)](https://youtu.be/imURIY-eqqA)
 
-##  Materials Required 
-### Electonic Components Required
+## **Materials Required** 
+### **Electonic Components Required**
 |Sl No|Electronic Component|Mechanism/Working Principle Indentified|Links|
 |-----|--------------------|---------------------------------------|-----|
-|1|PCB|||
+|1|PCB||https://en.wikipedia.org/wiki/Printed_circuit_board|
 |2|Power Transistor|n-p-n junction| https://www.elprocus.com/what-is-a-power-transistor-types-and-its-working/#:~:text=The%20transistor%20which%20is%20used,supplies%20given%20to%20the%20transistor.|
 |3|Regulators|Voltage regulation|https://cutt.ly/hjUOitk|
 |4|Capacitors|Variation of capacitance when in contact with earthed conductor|https://en.wikipedia.org/wiki/Capacitor|
-|5|Terminal Block|||
-|6|Tectile Switch|||
-|7|Aurdino|||
-|8|Heat Sinks|||
+|5|Terminal Block|Secure connections|https://www.electricaleasy.com/2018/03/terminal-block-types.html|
+|6|Tactile Switch|||
+|7|Aurdino|Microcontroller|https://www.arduino.cc/en/Guide/Introduction|
+|8|Heat Sinks|Transfer of thermal energy|https://en.wikipedia.org/wiki/Heat_sink|
 |9|Female Header Pins|||
-|10|LED|||
+|10|LED|p–n junction diode|https://en.wikipedia.org/wiki/Light-emitting_diode|
 |11|Power Supply Jack|||
-|12|Resistors|||
+|12|Resistors|Principle of Ohm's law|https://en.wikipedia.org/wiki/Resistor|
 |13|Infrared Sensor||https://robu.in/ir-sensor-working/|
-|14|Solenoid|||
-### Mechanical components Required
+|14|Solenoid|Principle of “electromagnetism”|https://en.wikipedia.org/wiki/Solenoid|
+### **Mechanical components Required**
 |Sl No|Mechanical Component|Mechanism/Working Principal Indentified|Links|
 |-----|--------------------|---------------------------------------|-----|
 |1|Stepper Motor Driver||https://www.pololu.com/category/120/stepper-motor-drivers|
