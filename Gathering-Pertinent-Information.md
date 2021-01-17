@@ -71,9 +71,9 @@ The link to the video: [Automatic Stamping Machine(No controller used)](https://
 |Sl No|Electronic Component|Mechanism/Working Principle Indentified|Links|
 |-----|--------------------|---------------------------------------|-----|
 |1|PCB|||
-|2|Power Transistor|||
-|3|Regulators|||
-|4|Capacitors|||
+|2|Power Transistor|n-p-n junction| https://www.elprocus.com/what-is-a-power-transistor-types-and-its-working/#:~:text=The%20transistor%20which%20is%20used,supplies%20given%20to%20the%20transistor.|
+|3|Regulators|Voltage regulation|https://cutt.ly/hjUOitk|
+|4|Capacitors|Variation of capacitance when in contact with earthed conductor|https://en.wikipedia.org/wiki/Capacitor|
 |5|Terminal Block|||
 |6|Tectile Switch|||
 |7|Aurdino|||
@@ -82,12 +82,12 @@ The link to the video: [Automatic Stamping Machine(No controller used)](https://
 |10|LED|||
 |11|Power Supply Jack|||
 |12|Resistors|||
-|13|Infrared Sensor|||
+|13|Infrared Sensor||https://robu.in/ir-sensor-working/|
 |14|Solenoid|||
 ### Mechanical components Required
 |Sl No|Mechanical Component|Mechanism/Working Principal Indentified|Links|
 |-----|--------------------|---------------------------------------|-----|
-|1|Stepper Motor Driver|||
+|1|Stepper Motor Driver||https://www.pololu.com/category/120/stepper-motor-drivers|
 |2|Stepper Motor Assembly|||
 |3|Timing Belt|||
 |4|Baring Assembly|||
