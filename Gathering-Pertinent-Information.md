@@ -73,28 +73,28 @@ The link to the video: [Automatic Stamping Machine(No controller used)](https://
 ***
 
 ## **Materials Required** 
-### **Electonic Components Required**
-|Sl No|Electronic Component|Mechanism/Working Principle Indentified|Links|
+### **Electronic Components Required**
+|SL No| Electronic Component| Mechanism/Working Principle Identified |Links|
 |-----|--------------------|---------------------------------------|-----|
-|1|PCB||https://en.wikipedia.org/wiki/Printed_circuit_board|
-|2|Power Transistor|n-p-n junction| https://www.elprocus.com/what-is-a-power-transistor-types-and-its-working/|
+|1|PCB|PCB helps to route power n electronics signals between different parts of the device |https://en.wikipedia.org/wiki/Printed_circuit_board|
+|2|Power Transistor |n-p-n junction| https://www.elprocus.com/what-is-a-power-transistor-types-and-its-working/|
 |3|Regulators|Voltage regulation|https://cutt.ly/hjUOitk|
 |4|Capacitors|Variation of capacitance when in contact with earthed conductor|https://en.wikipedia.org/wiki/Capacitor|
-|5|Terminal Block|Secure connections|https://www.electricaleasy.com/2018/03/terminal-block-types.html|
-|6|Tactile Switch|Breaks and joins the circuit|https://ecb.omron.com.sg/special/switch/basic02-03|
+|5|Terminal Block| Secure connections|https://www.electricaleasy.com/2018/03/terminal-block-types.html|
+|6|Tactile Switch| Breaks and joins the circuit|https://ecb.omron.com.sg/special/switch/basic02-03|
 |7|Aurdino|Microcontroller|https://www.arduino.cc/en/Guide/Introduction|
-|8|Heat Sinks|Transfer of thermal energy|https://en.wikipedia.org/wiki/Heat_sink|
+|8|Heat Sinks| Transfer of thermal energy|https://en.wikipedia.org/wiki/Heat_sink|
 |9|Female Header Pins||https://en.wikipedia.org/wiki/Pin_header|
 |10|LED|p–n junction diode|https://en.wikipedia.org/wiki/Light-emitting_diode|
-|11|Power Supply Jack||https://en.wikipedia.org/wiki/DC_connector|
+|11|Power Supply Jack| It receives power and is mounted in the appliance, either on a PCB or in the chassis|https://en.wikipedia.org/wiki/DC_connector|
 |12|Resistors|Principle of Ohm's law|https://en.wikipedia.org/wiki/Resistor|
-|13|Infrared Sensor|Emission, and detection of infrared radiation|https://robu.in/ir-sensor-working/|
+|13|Infrared Sensor| Emission, and detection of infrared radiation|https://robu.in/ir-sensor-working/|
 |14|Solenoid|Principle of “electromagnetism”|https://en.wikipedia.org/wiki/Solenoid|
 ### **Mechanical components Required**
-|Sl No|Mechanical Component|Mechanism/Working Principal Indentified|Links|
+|Sl No| Mechanical Component| Mechanism/Working Principal Identified |Links|
 |-----|--------------------|---------------------------------------|-----|
-|1|Stepper Motor Driver|Supply of current through various phases in pulses|https://www.pololu.com/category/120/stepper-motor-drivers|
-|2|Stepper Motor||https://en.wikipedia.org/wiki/Stepper_motor|
-|3|Timing Belt||https://www.systeal.com/5239-large_default/stepper-motor-timing-belt-gt2.jpg|
-|4|Bearing Assembly||https://3.imimg.com/data3/GU/PP/MY-513384/ball-bearing-assembly-250x250.jpg|
+|1|Stepper Motor Driver| Supply of current through various phases in pulses|https://www.pololu.com/category/120/stepper-motor-drivers|
+|2|Stepper Motor| Principle of electromagnetism |https://en.wikipedia.org/wiki/Stepper_motor|
+|3|Timing Belt| It helps turn the camshafts via the crankshaft as the various parts rotate at a consistent ratio of speeds|https://www.systeal.com/5239-large_default/stepper-motor-timing-belt-gt2.jpg|
+|4|Bearing Assembly| It support the shaft that rotates inside the machinery|https://3.imimg.com/data3/GU/PP/MY-513384/ball-bearing-assembly-250x250.jpg|
 
