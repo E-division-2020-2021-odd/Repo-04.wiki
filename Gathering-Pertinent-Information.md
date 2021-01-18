@@ -37,7 +37,7 @@ By using this machine we can easily print the logo, name, details of the company
 ***
 
 ### **Principle**: 
-An automatic stamping machine works on the principle of a microcontroller named Arduino. This project aims at developing a working model of an Arduino Controlled Stamping Machine that works on an Arduino controller that controls the feed and stamping mechanism of product useful in many kinds of industries.
+An automatic stamping machine works on the principle of a microcontroller named Arduino. This project aims at developing a working model of an Arduino Controlled Stamping Machine that controls the feed and stamping mechanism of products useful in many kinds of industries.
 
 <img src="https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/0/a000067_front_3.jpg" width="400" height="300" />
 
