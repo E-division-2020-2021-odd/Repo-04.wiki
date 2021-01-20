@@ -58,7 +58,7 @@ cards.
 ### **Existing solutions to the problem**: 
 There are various kinds of stamping machines already in use in different industries that are based on different mechanisms.
 <img src="https://5.imimg.com/data5/GL/SQ/MY-38608861/batch-coding-machine-500x500.jpg" width="400" height="400" /> <img src="https://5.imimg.com/data5/JA/UD/MY-16362964/automatic-cutting-machine-500x500.jpg" width="400" height="400" />
-
+![](https://www.lionop.com/img/productimages/b/B33.jpg)
 ***
 
 ### **Various kinds of solutions**:
