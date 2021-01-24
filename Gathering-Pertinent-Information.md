@@ -149,3 +149,13 @@ The link to the video: [Automatic Stamping Machine(No controller used)](https://
 1.  International Journal of Scientific & Engineering Research, Volume 8, Issue 2, February-2017 ISSN 2229-5518 ARDUINO CONTROLLED AUTOMATIC PAPER STAMPING MACHINE Yusha Patel, Prajakta Atale, Maitri Shah; Prof. R.S. Deshmukh.
 1.  International Journal of Advance Research in Science and Engineering, Vol. No. 6, Issue No. 2 February 2017, AUTOMATIC STAMPING AND PAD PRINTING MACHINE Mr. D .S .Welkar 1 , Lalit S.Saindane2 , Niraj S. Nerker3 , Harshal R.Baviskar4 ,Vishal P. Sonawane5
 1. https://www.speedystamps.co.uk/blog/2019/11/the-history-of-stamping/#:~:text=The%20earliest%20example%20of%20what,fabric%20to%20form%20an%20impression.
+
+### **Image References**:
+[1] https://www.speedystamps.co.uk/blog/wp-content/uploads/2019/11/printing-1093509_1920-1024x717.png
+[2] https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/0/a000067_front_3.jpg
+[3] https://5.imimg.com/data5/GL/SQ/MY-38608861/batch-coding-machine-500x500.jpg
+[4] https://5.imimg.com/data5/JA/UD/MY-16362964/automatic-cutting-machine-500x500.jpg
+[5] https://www.lionop.com/img/productimages/b/B33.jpg
+[6] https://cdn3.volusion.com/gfkyz.renpk/v/vspfiles/photos/Pyramid-3600-2.jpg
+[7] https://i.ytimg.com/vi/ZdLs4QHct60/maxresdefault.jpg
+[8] https://i.ytimg.com/vi/imURIY-eqqA/maxresdefault.jpg
