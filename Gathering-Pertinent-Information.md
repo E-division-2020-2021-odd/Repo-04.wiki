@@ -16,8 +16,12 @@ The wax seal first appeared in the Middle Ages, and like many seals before it wa
 Woodblock printing was commonplace in 14th-century Europe but was costly and time-consuming. This led many metalsmiths to experiment with movable type.
 Johannes Gutenberg perfected the technique in 1450, adapting an old wine press and metal handset blocks. His invention became famous and made it easier to mass-produce books like the Bible. Unfortunately, he didn’t get to enjoy his invention for long, as it was taken from him in a lawsuit and given to one of his debtors.
 
-<img src="https://www.speedystamps.co.uk/blog/wp-content/uploads/2019/11/printing-1093509_1920-1024x717.png" width="500" height="400" /> 
-                       Image[1]
+<p align="center">
+    <img src="https://www.speedystamps.co.uk/blog/wp-content/uploads/2019/11/printing-1093509_1920-1024x717.png" width="500" height="400" />
+</p>
+<p align="center">
+    Fig: Printing press (1450 CE)[1]
+</p>
 
 **Quick-drying ink (the 1800s)**:
 Ink has been made from different substances over the centuries, from soot and turpentine to lead and egg whites. Printers added chemicals to their inks for a number of reasons. But it wasn’t until the 19th century that solvents were added, dramatically cutting the time it took for the ink to dry.
@@ -40,8 +44,9 @@ By using this machine we can easily print the logo, name, details of the company
 ### **Principle**: 
 An automatic stamping machine works on the principle of a microcontroller named Arduino. This project aims at developing a working model of an Arduino Controlled Stamping Machine that controls the feed and stamping mechanism of products useful in many kinds of industries.
 
-<img src="https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/0/a000067_front_3.jpg" width="400" height="300" /> 
-               Image[2]
+<img src="https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/0/a000067_front_3.jpg" width="400" height="300" />
+
+Fig: Arduino Mega[2]
 
 ***
 ### **Advantages of Automatic Stamping Machine**:
@@ -60,13 +65,19 @@ cards.
 ### **Existing solutions to the problem**: 
 There are various kinds of stamping machines already in use in different industries that are based on different mechanisms.
 <img src="https://5.imimg.com/data5/GL/SQ/MY-38608861/batch-coding-machine-500x500.jpg" width="400" height="400" />
-Image[03]
-<img src="https://5.imimg.com/data5/JA/UD/MY-16362964/automatic-cutting-machine-500x500.jpg" width="400" height="400" /> 
-Image[04]
+<img src="https://5.imimg.com/data5/JA/UD/MY-16362964/automatic-cutting-machine-500x500.jpg" width="400" height="400" />
+
+<p align="left">
+    Fig: Electric Manual Stamping machine[3]&nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;Fig: Industrial Automatic Stamping Machine[4]
+</p>
+
 <img src="https://www.lionop.com/img/productimages/b/B33.jpg" width="400" height="400" />
-Image[05]
 <img src="https://cdn3.volusion.com/gfkyz.renpk/v/vspfiles/photos/Pyramid-3600-2.jpg" width="400" height="400" />
-Image[06]
+
+<p align="left">
+    Fig: Manual Stamping machine[5]&nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;   &nbsp;Fig: Mini Automatic Stamping Machine[6]
+</p>
+
 ***
 
 ### **Various kinds of solutions**:
@@ -90,12 +101,18 @@ There are basically 3 kinds of solutions or methods with which the machine can b
 ***
 
 ### Do It Yourself Solutions:
-<img src="https://i.ytimg.com/vi/ZdLs4QHct60/maxresdefault.jpg" width="450" height="300" /> 
-
+<img src="https://i.ytimg.com/vi/ZdLs4QHct60/maxresdefault.jpg" width="450" height="300" />
+<p align="left">
+    Fig: Automatic stamping machine using arduino[7]
+</p>
+ 
 The link to the video: [Automatic Stamping Machine using Arduino](https://www.youtube.com/watch?v=ZdLs4QHct60)
 
 <img src="https://i.ytimg.com/vi/imURIY-eqqA/maxresdefault.jpg" width="450" height="300" />
-
+<p align="left">
+    Fig: Automatic stamping machine(No controller used)[8]
+</p>
+ 
 The link to the video: [Automatic Stamping Machine(No controller used)](https://youtu.be/imURIY-eqqA)
 
 ***
