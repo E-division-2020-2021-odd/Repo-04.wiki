@@ -9,6 +9,11 @@
 
 ***
 
+### **Sprint 1: Virtual Model**
+![Virtual Photo](https://github.com/E-division-2020-2021-odd/Repo-04/blob/main/sensorpic.jpeg)
+
+***
+
 ### **Sprint 1: Model**
 ![Photo](https://github.com/E-division-2020-2021-odd/Repo-04/blob/main/sensorpic.jpeg)
 
