@@ -10,7 +10,7 @@
 ***
 
 ### **Sprint 1: Virtual Model**
-![Virtual Photo](https://github.com/E-division-2020-2021-odd/Repo-04/blob/main/sensorpic.jpeg)
+![Virtual Photo](https://github.com/E-division-2020-2021-odd/Repo-04/blob/main/sensorvirtualmodel.png)
 
 ***
 
