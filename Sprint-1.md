@@ -5,6 +5,6 @@
 ***
 
 ### **Sprint 1: Flowchart**
-![Flowchart](https://github.com/E-division-2020-2021-odd/Repo-04/blob/main/function%20clusteringnew.png)
+![Flowchart](https://github.com/E-division-2020-2021-odd/Repo-04/blob/main/sensor.png)
 
 ***
