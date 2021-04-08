@@ -10,6 +10,6 @@
 ***
 
 ### **Sprint 1: Model**
-![Photo](https://github.com/E-division-2020-2021-odd/Repo-04/blob/main/sensor.png)
+![Photo](https://github.com/E-division-2020-2021-odd/Repo-04/blob/main/sensorpic.jpeg)
 
 ***
