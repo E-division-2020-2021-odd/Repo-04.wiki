@@ -17,7 +17,7 @@ Woodblock printing was commonplace in 14th-century Europe but was costly and tim
 Johannes Gutenberg perfected the technique in 1450, adapting an old wine press and metal handset blocks. His invention became famous and made it easier to mass-produce books like the Bible. Unfortunately, he didn’t get to enjoy his invention for long, as it was taken from him in a lawsuit and given to one of his debtors.
 
 <p align="center">
-    <img src="https://www.speedystamps.co.uk/blog/wp-content/uploads/2019/11/printing-1093509_1920-1024x717.png" width="500" height="400" />
+    <img src="https://www.speedystamps.co.uk/blog/wp-content/uploads/2019/11/printing-1093509_1920-1024x717.png" width="500" height="400" /> r
 </p>
 <p align="center">
     Fig: Printing press (1450 CE)[1]
